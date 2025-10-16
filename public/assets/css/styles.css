@@ -1,0 +1,21 @@
+.title{
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(161, 226, 228);
+    color: #333;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+.form{
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.form-btn button{
+    border-radius: 6px;
+    color: white;
+    padding: 8px;
+    background-color: rgb(75, 75, 171);
+    border: none;
+}

@@ -1,0 +1,95 @@
+/* Archivo: styles.css */
+
+/* Contenedor general */
+section {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Título */
+section h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Mensaje de error */
+.alert {
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Formulario */
+form.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Labels y inputs */
+label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #444;
+  font-size: 0.9rem;
+}
+
+input[type="number"],
+input[type="date"] {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-top: 0.25rem;
+  transition: border-color 0.3s;
+}
+
+input[type="number"]:focus,
+input[type="date"]:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Botones */
+.btn {
+  padding: 0.7rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Botón secundario (Cancelar) */
+.btn.secondary {
+  background-color: #6c757d;
+  margin-top: 0.5rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn.secondary:hover {
+  background-color: #5a6268;
+}
